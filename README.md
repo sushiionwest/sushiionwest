@@ -1,0 +1,1 @@
+Hi, I'm Will. I'm a developer in Madison, Wisconsin. I mostly build AI agents and web apps, and sometimes hardware projects with Arduino and ESP32. You can see more of what I've built at [sushiionwest.com](https://sushiionwest.com).
