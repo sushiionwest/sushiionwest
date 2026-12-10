@@ -1,36 +1,42 @@
-<a href="https://sushiionwest.com">
-  <img src="./assets/banner.png" alt="William Victor | AI engineer in Madison, WI. I build things that work." width="100%" />
-</a>
-
 <p align="center">
-  <a href="https://sushiionwest.com"><strong>Portfolio</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://sushiionwest.com/resume"><strong>Resume</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://sushiionwest.com/agent-gate"><strong>Agent Gate live demo</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:williamevictor@gmail.com"><strong>Email</strong></a>
+  <a href="https://sushiionwest.com">
+    <img src="./assets/hero.svg" width="100%" alt="William Victor | AI engineer in Madison, WI. I build things that work." />
+  </a>
 </p>
 
-I'm Will, an AI engineer in Madison, Wisconsin. I mostly build AI agents and web apps, along with Rust rules engines and small hardware projects when something needs to run close to the metal. Right now I'm at **Handshake AI**, building and reviewing evaluation tasks and rubrics for AI models.
+<p align="center">
+  <strong><a href="https://sushiionwest.com">sushiionwest.com</a></strong>
+  &nbsp;&middot;&nbsp;
+  <a href="https://sushiionwest.com/agent-gate">Agent Gate</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://bentosprint.com">Bento Sprint</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://sushiionwest.com/resume">Resume</a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:williamevictor@gmail.com">williamevictor@gmail.com</a>
+</p>
 
-The full 16-project log, interactive 3D Riftbound board, and build write-ups live at **[sushiionwest.com](https://sushiionwest.com)**.
+<p align="center">
+  <a href="https://sushiionwest.com/work/ml-round-2"><img src="./assets/card-01-riftbound.png" width="49%" alt="Riftbound Self-Play: PyTorch transformer and information-set MCTS on a Rust PyO3 rules port, 8x faster, 46% to 63% win rate." /></a>&nbsp;<a href="https://sushiionwest.com/agent-gate"><img src="./assets/card-02-agent-gate.png" width="49%" alt="Agent Gate: production state machine blocking illegal AI board moves, 64 evals, 34 adversarial, 0 rule violations." /></a>
+</p>
 
-### Selected work
+<p align="center">
+  <a href="https://sushiionwest.com/work/maple-home"><img src="./assets/card-03-maple-home.png" width="49%" alt="Maple Home: local Henesys Three.js office where each repo runs a Claude Code character in a native WKWebView window." /></a>&nbsp;<a href="https://bentosprint.com"><img src="./assets/card-04-bento-sprint.png" width="49%" alt="Bento Sprint: multi-user team Kanban with WIP locks, concurrency retries, and Slack, Discord and Notion sync." /></a>
+</p>
 
-| Project | What it is | Links |
+### Repos
+
+| Repo | Stack | What it is |
 | :--- | :--- | :--- |
-| **Riftbound Self-Play** | PyTorch 2-layer transformer + information-set MCTS trained through a hash-pinned Rust rules port via PyO3 (~8x faster than Python, 46% to 63% win rate with search). | [3D board & write-up](https://sushiionwest.com/work/ml-round-2) |
-| **Agent Gate / Bento Sprint** | Full-stack Kanban app for teams ([bentosprint.com](https://bentosprint.com)) with a deterministic TypeScript state machine checking every AI move (64 evals, 34 adversarial, 0 rule violations). | [Live browser demo](https://sushiionwest.com/agent-gate) &middot; [Code](https://github.com/sushiionwest/bento-agent-evals) |
-| **Maple Home** | Local MapleStory 2 Henesys town in Three.js where each repo gets a Claude Code character, per-job MCP approval prompts, and throwaway-index git undo. | [Write-up](https://sushiionwest.com/work/maple-home) |
-| **Uno R3 MCP** | 10-tool MCP server letting Claude find, flash (`arduino-cli`), and drive an Arduino Uno R3 motor thrust stand over USB serial, plus a deterministic mock mode. | [Code](https://github.com/sushiionwest/Uno-R3-MCP) &middot; [Write-up](https://sushiionwest.com/work/uno-r3-mcp) |
-| **LUNA** | Rust computer-use agent prototype with hand-written Sobel CV, a compiled `RegexSet` safety blocklist, and 73 passing unit tests (OS capture/input stubbed). | [Code](https://github.com/sushiionwest/LUNA) &middot; [Write-up](https://sushiionwest.com/work/luna) |
-| **Rust Hyprland Glass** | Custom frosted-glass blur and Fresnel refraction pipeline written in Rust, `wgpu`, and WGSL. | [Code](https://github.com/sushiionwest/RUSTHYPRLAND) &middot; [Write-up](https://sushiionwest.com/work/rusthyprland) |
+| [**`bento-agent-evals`**](https://github.com/sushiionwest/bento-agent-evals) | `TypeScript` | Eval suite and rule gate for Bento Sprint's AI actions (64 evals, 34 adversarial, 0 violations). |
+| [**`Uno-R3-MCP`**](https://github.com/sushiionwest/Uno-R3-MCP) | `Python` | 10-tool MCP server for Arduino Uno R3 over USB serial with `arduino-cli` and mock mode. |
+| [**`LUNA`**](https://github.com/sushiionwest/LUNA) | `Rust` | Computer-use prototype with hand-written Sobel CV, compiled `RegexSet` guard, and 73 unit tests. |
+| [**`RUSTHYPRLAND`**](https://github.com/sushiionwest/RUSTHYPRLAND) | `Rust · WGSL` | Frosted-glass blur and Fresnel refraction renderer written with `wgpu` and WGSL shaders. |
 
-### What I reach for
+<br />
 
-`TypeScript` &middot; `React` &middot; `Next.js` &middot; `Python` &middot; `PyTorch` &middot; `Rust` &middot; `Node.js` &middot; `MCP` &middot; `Three.js` &middot; `PostgreSQL` &middot; `Playwright` &middot; `C++ / ESP32`
-
----
-
-If you want to work together, or you just want to talk about any of this, email me at **[williamevictor@gmail.com](mailto:williamevictor@gmail.com)** or see the full log at **[sushiionwest.com](https://sushiionwest.com/#works)**.
+<p align="center">
+  <a href="https://sushiionwest.com/#works">
+    <img src="./assets/footer.svg" width="100%" alt="All 16 projects, live demos and build logs on sushiionwest.com" />
+  </a>
+</p>
